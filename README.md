@@ -10,3 +10,7 @@ Windows Vista on Discord for creating the Intel WiFi driver backport for Windows
 *DISCLAIMER*
 While I try to find the best and most compatible drivers for this project, some of these might not work on your configuration.
 I am not responsible if you end up bricking your installation of Windows Vista. Thank you.
+
+
+If you want to run Windows Longhorn on modern hardware I would recommend Longhorn Ultimate made by my friend Windows Vista on Discord:
+https://github.com/VistaLuki/WinLH-Ultimate
